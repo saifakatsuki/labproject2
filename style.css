@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #aaa;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+  vertical-align: middle;
+  word-wrap: break-word;
+}
+
+thead th {
+  background-color: #34c6dd;
+  color: white;
+}
+
+th.header {
+  background-color: #00bcd4;
+}
+
+.peach {
+  background-color: #fce2d6;
+}
+
+.yellow {
+  background-color: #ffe9a7;
+}
+
+.pink {
+  background-color: #f9cfdc;
+}
+
+.blue {
+  background-color: #e5f0fb;
+}
+
+.purple {
+  background-color: #f0dfff;
+}
+
+td[colspan] {
+  white-space: normal;
+}
